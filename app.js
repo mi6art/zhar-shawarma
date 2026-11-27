@@ -214,7 +214,7 @@
     root.classList.toggle('motion-enabled', motionEnabled);
     motionButton.setAttribute('aria-pressed', String(!motionEnabled));
     motionButton.disabled = motionQuery.matches;
-    motionButton.setAttribute('aria-label', motionEnabled ? 'Выключить анимацию' : 'Включить анимацию');
+    motionButton.setAttribute('aria-label', motionQuery.matches ? 'Анимация отключена настройкой устройства' : motionEnabled ? 'Выключить анимацию' : 'Включить анимацию');
     motionButton.querySelector('span').textContent = motionQuery.matches ? 'Движение уменьшено' : motionEnabled ? 'Без анимации' : 'Включить анимацию';
     if (!motionEnabled) {
       if (raf) cancelAnimationFrame(raf);
@@ -263,28 +263,4 @@
   });
   mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
   document.addEventListener('keydown', event => { if (event.key === 'Escape' && !mobileMenu.hidden) { closeMenu(); menuToggle.focus(); } });
-
-  const dialog = document.querySelector('#dish-dialog');
-  const dishes = {
-    classic: { title: 'Та самая классика', description: 'Мясо с вертела, томаты, лук, зелень и чесночный соус в поджаренном лаваше.', spice: 0 },
-    hot: { title: 'С огоньком', description: 'Мясо, овощи, зелень и соус с острым акцентом. Выберите комфортную для вас остроту.', spice: 1 },
-    fresh: { title: 'Больше свежести', description: 'Мясо с вертела, увеличенная порция овощей и зелени. Соус можно выбрать при заказе.', spice: 0 }
-  };
-  let selectedDish = dishes.classic;
-  function selection() { return `${selectedDish.title}. Острота: ${dialog.querySelector('input[name="spice"]:checked').value}.`; }
-  function updateChoice() { dialog.querySelector('.choice-summary').textContent = selection(); dialog.querySelector('.copy-status').textContent = ''; }
-  document.querySelectorAll('[data-dish]').forEach(button => button.addEventListener('click', () => {
-    selectedDish = dishes[button.dataset.dish];
-    document.querySelector('#dish-title').textContent = selectedDish.title;
-    document.querySelector('#dish-description').textContent = selectedDish.description;
-    dialog.querySelectorAll('input[name="spice"]')[selectedDish.spice].checked = true;
-    updateChoice(); dialog.showModal();
-  }));
-  dialog.querySelectorAll('input[name="spice"]').forEach(input => input.addEventListener('change', updateChoice));
-  dialog.addEventListener('click', event => { if (event.target === dialog) { const rect = dialog.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close(); } });
-  document.querySelector('#copy-choice').addEventListener('click', async () => {
-    const status = dialog.querySelector('.copy-status');
-    try { await navigator.clipboard.writeText(selection()); status.textContent = 'Выбор скопирован. Заказ не отправлялся.'; }
-    catch (_) { status.textContent = 'Скопируйте текст вашего выбора выше. Заказ не отправлялся.'; }
-  });
 })();

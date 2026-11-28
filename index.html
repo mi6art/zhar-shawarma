@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#161310">
-  <title>Шаурма у Хачика — Коломна</title>
-  <meta name="description" content="Меню «Шаурмы у Хачика» в Коломне: шаурма, гирос, шашлык и выпечка. Цены, адрес и заказ по телефону, в WhatsApp и MAX.">
-  <meta property="og:title" content="Шаурма у Хачика — Коломна">
-  <meta property="og:description" content="Шаурма, гирос, шашлык и выпечка. Меню и заказ. Коломна, ул. Ленина, 96Б.">
+  <title>Шаурма у Хачика в Коломне | Доставка и самовывоз</title>
+  <meta name="description" content="Сочная шаурма, гирос, шашлык и хачапури в Коломне. ул. Ленина, 96Б. Звоните: +7 (910) 003-22-88">
+  <meta property="og:title" content="Шаурма у Хачика в Коломне | Доставка и самовывоз">
+  <meta property="og:description" content="Шаурма, гирос, шашлык и выпечка. Доставка и самовывоз. Коломна, ул. Ленина, 96Б.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:url" content="https://mi6art.github.io/zhar-shawarma/">
@@ -40,9 +40,9 @@
   <link rel="preload" href="./assets/fire-poster.webp" as="image" media="(min-width: 760px)" fetchpriority="high">
   <link rel="preload" href="./assets/fire-mobile-poster.webp" as="image" media="(max-width: 759px)" fetchpriority="high">
   <link rel="preload" href="./assets/motion/mobile-preview.webp" as="image" media="(max-width: 759px) and (prefers-reduced-motion: no-preference), (pointer: coarse) and (prefers-reduced-motion: no-preference)" fetchpriority="high">
-  <link rel="stylesheet" href="./styles.css?v=menu1">
-  <script src="./mobile-motion.js?v=motion4" defer></script>
-  <script src="./app.js?v=motion4" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=order3">
+  <script src="./mobile-motion.js?v=motion5" defer></script>
+  <script src="./app.js?v=motion5" defer></script>
 </head>
 <body>
   <a class="skip" href="#menu">Перейти к меню</a>
@@ -87,13 +87,17 @@
           </div>
         </div>
         <div class="container stage-bottom">
-          <button class="scroll-invite" type="button" data-next-scene><svg width="18" height="24" viewBox="0 0 18 24" fill="none" aria-hidden="true"><rect x="1" y="1" width="16" height="22" rx="8" stroke="currentColor"/><path d="M9 6v5" stroke="currentColor"/></svg><span>Следующая сцена</span></button>
           <nav class="chapter-nav" aria-label="Сцены приготовления">
             <button class="chapter-button is-active" type="button" data-scene="0" aria-current="step"><span><b>01</b> На огне</span><span class="chapter-track" aria-hidden="true"><i></i></span></button>
             <button class="chapter-button" type="button" data-scene="1"><span><b>02</b> Тонкий срез</span><span class="chapter-track" aria-hidden="true"><i></i></span></button>
             <button class="chapter-button" type="button" data-scene="2"><span><b>03</b> В лаваш</span><span class="chapter-track" aria-hidden="true"><i></i></span></button>
           </nav>
-          <button class="motion-toggle" type="button" aria-pressed="false" aria-label="Выключить анимацию"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3v10M11 3v10" stroke="currentColor" stroke-width="2"/></svg><span>Без анимации</span></button>
+          <button class="motion-toggle" type="button" aria-pressed="false" aria-label="Выключить анимацию" title="Выключить анимацию">
+            <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true">
+              <path class="motion-pause-icon" d="M5 3v10M11 3v10" stroke="currentColor" stroke-width="2"/>
+              <path class="motion-play-icon" d="m5 3 8 5-8 5Z" fill="currentColor"/>
+            </svg>
+          </button>
         </div>
       </div>
       <div class="static-story container">
@@ -271,18 +275,21 @@
             <div><dt>Адрес</dt><dd>Коломна, ул. Ленина, 96Б</dd></div>
             <div><dt>Телефон</dt><dd><a class="contact-phone" href="tel:+79100032288">+7 (910) 003-22-88</a></dd></div>
           </dl>
-          <p class="contact-label" id="contact-label">Свяжитесь с нами</p>
-          <div class="contact-actions" role="group" aria-labelledby="contact-label">
-            <a class="contact-link call-link" href="tel:+79100032288" aria-label="Позвонить" title="Позвонить">
+          <p class="order-options">Доставка и самовывоз</p>
+          <div class="contact-actions" role="group" aria-label="Способы заказа">
+            <a class="contact-link call-link" href="tel:+79100032288">
               <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 16.4v2.9a1.8 1.8 0 0 1-2 1.7A18 18 0 0 1 3 5a1.8 1.8 0 0 1 1.8-2h2.8a1.7 1.7 0 0 1 1.7 1.5l.5 2.5a1.8 1.8 0 0 1-.5 1.8l-1.2 1.2a14.1 14.1 0 0 0 5.9 5.9l1.2-1.2a1.8 1.8 0 0 1 1.8-.5l2.5.5a1.7 1.7 0 0 1 1.5 1.7Z"/>
               </svg>
+              <span>Позвонить</span>
             </a>
-            <a class="contact-link" href="https://wa.me/79100032288?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7." aria-label="Заказать в WhatsApp" title="Заказать в WhatsApp">
+            <a class="contact-link" href="https://wa.me/79100032288?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7.">
               <img src="./assets/whatsapp-logo.svg" width="40" height="40" alt="">
+              <span>Написать в <span class="contact-service">WhatsApp</span></span>
             </a>
-            <a class="contact-link" href="https://max.ru/u/f9LHodD0cOJJQ2_A6lWQbXdCev-RJ7ny748B_dLMRW-oDB8ybTfrMpY9QYA" aria-label="Написать в MAX" title="Написать в MAX">
+            <a class="contact-link" href="https://max.ru/u/f9LHodD0cOJJQ2_A6lWQbXdCev-RJ7ny748B_dLMRW-oDB8ybTfrMpY9QYA">
               <img src="./assets/max-logo.webp" width="40" height="40" alt="">
+              <span>Написать в <span class="contact-service">MAX</span></span>
             </a>
           </div>
         </div>

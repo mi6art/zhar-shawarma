@@ -214,8 +214,9 @@
     root.classList.toggle('motion-enabled', motionEnabled);
     motionButton.setAttribute('aria-pressed', String(!motionEnabled));
     motionButton.disabled = motionQuery.matches;
-    motionButton.setAttribute('aria-label', motionQuery.matches ? 'Анимация отключена настройкой устройства' : motionEnabled ? 'Выключить анимацию' : 'Включить анимацию');
-    motionButton.querySelector('span').textContent = motionQuery.matches ? 'Движение уменьшено' : motionEnabled ? 'Без анимации' : 'Включить анимацию';
+    const motionLabel = motionQuery.matches ? 'Анимация отключена настройкой устройства' : motionEnabled ? 'Выключить анимацию' : 'Включить анимацию';
+    motionButton.setAttribute('aria-label', motionLabel);
+    motionButton.title = motionLabel;
     if (!motionEnabled) {
       if (raf) cancelAnimationFrame(raf);
       raf = 0; queue = []; activeScene = -1; syncChapters(0, 0);
@@ -224,7 +225,6 @@
   }
   buttons.forEach(button => button.addEventListener('click', () => goScene(Number(button.dataset.scene))));
   document.querySelectorAll('[data-scene-link]').forEach(link => link.addEventListener('click', event => { event.preventDefault(); goScene(Number(link.dataset.sceneLink)); }));
-  document.querySelector('[data-next-scene]').addEventListener('click', () => goScene(Math.min(2, activeScene + 1)));
   motionButton.addEventListener('click', () => {
     if (motionQuery.matches) return;
     const top = scrollY + story.getBoundingClientRect().top;

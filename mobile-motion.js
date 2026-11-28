@@ -169,8 +169,9 @@ window.initMobileStory = function () {
     root.classList.toggle('motion-enabled', enabled);
     toggle.disabled = reduced.matches;
     toggle.setAttribute('aria-pressed', String(!enabled));
-    toggle.setAttribute('aria-label', reduced.matches ? 'Анимация отключена настройкой устройства' : enabled ? 'Выключить анимацию' : 'Включить анимацию');
-    toggle.querySelector('span').textContent = reduced.matches ? 'Движение уменьшено' : enabled ? 'Без анимации' : 'Включить анимацию';
+    const motionLabel = reduced.matches ? 'Анимация отключена настройкой устройства' : enabled ? 'Выключить анимацию' : 'Включить анимацию';
+    toggle.setAttribute('aria-label', motionLabel);
+    toggle.title = motionLabel;
     if (!enabled) {
       root.classList.add('story-fonts-ready');
       cancelAnimationFrame(raf); raf = 0; previousTime = 0;
@@ -185,7 +186,6 @@ window.initMobileStory = function () {
   }
   buttons.forEach(button => button.addEventListener('click', () => goScene(Number(button.dataset.scene))));
   document.querySelectorAll('[data-scene-link]').forEach(link => link.addEventListener('click', event => { event.preventDefault(); goScene(Number(link.dataset.sceneLink)); }));
-  document.querySelector('[data-next-scene]').addEventListener('click', () => goScene(Math.min(2, active + 1)));
   toggle.addEventListener('click', () => {
     const inside = story.getBoundingClientRect().bottom > 0 && story.getBoundingClientRect().top < innerHeight;
     disabled = !disabled; setMotion(); if (inside) scrollTo({top:start, behavior:'instant'});

@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#161310">
   <title>Шаурма у Хачика — Коломна</title>
-  <meta name="description" content="Шаурма у Хачика в Коломне, улица Ленина, 96Б. Телефон и заказ через мессенджеры.">
+  <meta name="description" content="Меню «Шаурмы у Хачика» в Коломне: шаурма, гирос, шашлык и выпечка. Цены, адрес и заказ по телефону, в WhatsApp и MAX.">
   <meta property="og:title" content="Шаурма у Хачика — Коломна">
-  <meta property="og:description" content="Коломна, улица Ленина, 96Б. Телефон и заказ через мессенджеры.">
+  <meta property="og:description" content="Шаурма, гирос, шашлык и выпечка. Меню и заказ. Коломна, ул. Ленина, 96Б.">
   <meta property="og:type" content="website">
   <link rel="icon" href="./assets/khachik-logo.svg" type="image/svg+xml">
   <link rel="preload" href="./assets/fire-poster.webp" as="image" media="(min-width: 760px)" fetchpriority="high">
   <link rel="preload" href="./assets/fire-mobile-poster.webp" as="image" media="(max-width: 759px)" fetchpriority="high">
   <link rel="preload" href="./assets/motion/mobile-preview.webp" as="image" media="(max-width: 759px) and (prefers-reduced-motion: no-preference), (pointer: coarse) and (prefers-reduced-motion: no-preference)" fetchpriority="high">
-  <link rel="stylesheet" href="./styles.css?v=contacts4">
+  <link rel="stylesheet" href="./styles.css?v=menu1">
   <script src="./mobile-motion.js?v=motion4" defer></script>
   <script src="./app.js?v=motion4" defer></script>
 </head>
 <body>
-  <a class="skip" href="#visit">Перейти к контактам</a>
+  <a class="skip" href="#menu">Перейти к меню</a>
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="wordmark" aria-label="Шаурма у Хачика, на главную">
@@ -26,13 +26,16 @@
       </a>
       <nav aria-label="Основная навигация" class="main-nav">
         <a href="#story" data-scene-link="0">Как делают шаурму</a>
+        <a href="#menu">Меню</a>
         <a href="#visit">Контакты</a>
       </nav>
       <a href="#visit" class="nav-action">Заказать <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню"><span></span><span></span></button>
     </div>
     <nav id="mobile-menu" class="mobile-menu" aria-label="Мобильная навигация" hidden>
-      <a href="#story" data-scene-link="0">Как делают шаурму</a><a href="#visit">Контакты</a>
+      <a href="#menu">Меню</a>
+      <a href="#story" data-scene-link="0">Как делают шаурму</a>
+      <a href="#visit">Контакты</a>
     </nav>
   </header>
   <main id="top">
@@ -44,7 +47,7 @@
         <div class="container story-content">
           <div class="chapter is-current" data-chapter="0">
             <span class="chapter-eyebrow">Коломна · ул. Ленина, 96Б</span><h1>Шаурма<br>у Хачика</h1>
-            <a class="button" href="#visit">Заказать <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            <a class="button" href="#menu">Смотреть меню <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></a>
           </div>
           <div class="chapter" data-chapter="1">
             <h2>Тонкий срез</h2>
@@ -53,7 +56,7 @@
           <div class="chapter" data-chapter="2">
             <h2>Всё в лаваш</h2>
             <p>Мясо, овощи и соус заворачивают в лаваш.</p>
-            <a class="button" href="#visit">Заказать <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            <a class="button" href="#menu">Смотреть меню <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></a>
           </div>
         </div>
         <div class="container stage-bottom">
@@ -69,6 +72,168 @@
       <div class="static-story container">
         <figure><img src="./assets/slice-poster.webp" width="1280" height="720" alt="Нарезка мяса с вертела" loading="lazy"><figcaption>Тонкий срез</figcaption></figure>
         <figure><img src="./assets/wrap-poster.webp" width="1280" height="720" alt="Готовая шаурма на тарелке" loading="lazy"><figcaption>Всё в лаваш</figcaption></figure>
+      </div>
+    </section>
+    <section class="food-menu section" aria-labelledby="menu">
+      <div class="container">
+        <h2 id="menu" tabindex="-1">Меню</h2>
+        <div class="menu-featured">
+          <a class="menu-feature" href="#menu-wraps">
+            <img src="./assets/wrap-poster.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+            <span class="menu-feature-text">
+              <strong>Шаурма и гирос</strong>
+              <span>от 300&nbsp;₽</span>
+            </span>
+            <span class="menu-feature-arrow" aria-hidden="true">↓</span>
+          </a>
+          <a class="menu-feature" href="#menu-grill">
+            <img src="./assets/menu/shashlik.webp" width="840" height="560" alt="" loading="lazy" decoding="async">
+            <span class="menu-feature-text">
+              <strong>На углях</strong>
+              <span>от 300&nbsp;₽</span>
+            </span>
+            <span class="menu-feature-arrow" aria-hidden="true">↓</span>
+          </a>
+          <a class="menu-feature" href="#menu-bakery">
+            <img src="./assets/menu/khachapuri.webp" width="840" height="560" alt="" loading="lazy" decoding="async">
+            <span class="menu-feature-text">
+              <strong>Из печи</strong>
+              <span>от 500&nbsp;₽</span>
+            </span>
+            <span class="menu-feature-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+        <nav class="menu-index" aria-label="Разделы меню">
+          <a href="#menu-wraps">Шаурма и гирос</a>
+          <a href="#menu-grill">На углях</a>
+          <a href="#menu-bakery">Выпечка</a>
+          <a href="#menu-sides">Горячее и гарниры</a>
+        </nav>
+        <div class="menu-catalog">
+          <section class="menu-category" id="menu-wraps" aria-labelledby="menu-wraps-title">
+            <h3 id="menu-wraps-title">Шаурма и гирос</h3>
+            <div class="menu-groups">
+              <section class="menu-group">
+                <h4>Шаурма <span>300 г</span></h4>
+                <ul class="price-list">
+                  <li><span>Куриная</span><strong>300&nbsp;₽</strong></li>
+                  <li><span>Свиная</span><strong>330&nbsp;₽</strong></li>
+                </ul>
+              </section>
+              <section class="menu-group">
+                <h4>Гирос <span>250 / 270 г</span></h4>
+                <ul class="price-list">
+                  <li><span>Свиной</span><strong>400&nbsp;₽</strong></li>
+                  <li><span>Куриный</span><strong>300&nbsp;₽</strong></li>
+                  <li><span>С люля-кебабом</span><strong>450&nbsp;₽</strong></li>
+                  <li><span>На тарелке</span><strong>400&nbsp;₽</strong></li>
+                  <li><span>От шефа</span><strong>450&nbsp;₽</strong></li>
+                </ul>
+              </section>
+            </div>
+          </section>
+          <section class="menu-category" id="menu-grill" aria-labelledby="menu-grill-title">
+            <h3 id="menu-grill-title">На углях</h3>
+            <div class="menu-groups">
+              <section class="menu-group">
+                <h4>Шашлык из курицы <span>200 г</span></h4>
+                <ul class="price-list">
+                  <li><span>Бедро</span><strong>450&nbsp;₽</strong></li>
+                  <li><span>Голень</span><strong>400&nbsp;₽</strong></li>
+                  <li><span>Крылышки</span><strong>300&nbsp;₽</strong></li>
+                  <li><span>Филе грудки</span><strong>500&nbsp;₽</strong></li>
+                </ul>
+              </section>
+              <section class="menu-group">
+                <h4>Шашлык из свинины <span>200 г</span></h4>
+                <ul class="price-list">
+                  <li><span>Шейка</span><strong>600&nbsp;₽</strong></li>
+                  <li><span>Рёбрышки</span><strong>550&nbsp;₽</strong></li>
+                  <li><span>Корейка</span><strong>550&nbsp;₽</strong></li>
+                  <li><span>Мякоть</span><strong>550&nbsp;₽</strong></li>
+                </ul>
+              </section>
+              <section class="menu-group">
+                <h4>Шашлык из баранины <span>200 г</span></h4>
+                <ul class="price-list">
+                  <li><span>Корейка</span><strong>700&nbsp;₽</strong></li>
+                  <li><span>Рёбра</span><strong>500&nbsp;₽</strong></li>
+                  <li><span>Мякоть</span><strong>600&nbsp;₽</strong></li>
+                </ul>
+              </section>
+              <section class="menu-group">
+                <h4>Люля-кебаб <span>250 г</span></h4>
+                <ul class="price-list">
+                  <li><span>Баранина</span><strong>600&nbsp;₽</strong></li>
+                  <li><span>Курица</span><strong>450&nbsp;₽</strong></li>
+                  <li><span>Говядина</span><strong>550&nbsp;₽</strong></li>
+                </ul>
+              </section>
+              <section class="menu-group">
+                <h4>Рыба на углях <span>200 г</span></h4>
+                <ul class="price-list">
+                  <li><span>Форель</span><strong>600&nbsp;₽</strong></li>
+                  <li><span>Карп</span><strong>400&nbsp;₽</strong></li>
+                </ul>
+              </section>
+            </div>
+          </section>
+          <section class="menu-category" id="menu-bakery" aria-labelledby="menu-bakery-title">
+            <h3 id="menu-bakery-title">Выпечка</h3>
+            <div class="menu-groups">
+              <section class="menu-group">
+                <h4>Хачапури <span>400 г</span></h4>
+                <ul class="price-list">
+                  <li><span>Аджарский</span><strong>550&nbsp;₽</strong></li>
+                  <li><span>Имеретинский</span><strong>500&nbsp;₽</strong></li>
+                  <li><span>Мегрельский</span><strong>600&nbsp;₽</strong></li>
+                </ul>
+              </section>
+              <section class="menu-group">
+                <h4>Осетинские пироги <span>500 г</span></h4>
+                <ul class="price-list">
+                  <li><span>С сыром</span><strong>650&nbsp;₽</strong></li>
+                  <li><span>С мясом</span><strong>750&nbsp;₽</strong></li>
+                  <li><span>С картошкой</span><strong>500&nbsp;₽</strong></li>
+                  <li><span>Со шпинатом</span><strong>700&nbsp;₽</strong></li>
+                </ul>
+              </section>
+              <section class="menu-group">
+                <h4>Пицца по-гречески <span>400 г</span></h4>
+                <ul class="price-list">
+                  <li><span>Афина</span><strong>700&nbsp;₽</strong></li>
+                  <li><span>Маргарита</span><strong>600&nbsp;₽</strong></li>
+                  <li><span>С грибами</span><strong>500&nbsp;₽</strong></li>
+                  <li><span>С беконом</span><strong>600&nbsp;₽</strong></li>
+                  <li><span>Пеперони</span><strong>600&nbsp;₽</strong></li>
+                  <li><span>Салями</span><strong>600&nbsp;₽</strong></li>
+                </ul>
+              </section>
+            </div>
+          </section>
+          <section class="menu-category" id="menu-sides" aria-labelledby="menu-sides-title">
+            <h3 id="menu-sides-title">Горячее и гарниры</h3>
+            <div class="menu-groups">
+              <section class="menu-group">
+                <h4>Горячее</h4>
+                <ul class="price-list">
+                  <li><span>Курица гриль <small>1 кг</small></span><strong>680&nbsp;₽</strong></li>
+                  <li><span>Рулька <small>1 кг</small></span><strong>850&nbsp;₽</strong></li>
+                  <li><span>Цыплёнок табака <small>1 шт.</small></span><strong>600&nbsp;₽</strong></li>
+                  <li><span>Плов <small>250 г</small></span><strong>350&nbsp;₽</strong></li>
+                </ul>
+              </section>
+              <section class="menu-group">
+                <h4>Гарниры</h4>
+                <ul class="price-list">
+                  <li><span>Овощи на гриле <small>200 г</small></span><strong>300&nbsp;₽</strong></li>
+                  <li><span>Шампиньоны на углях</span><strong>300&nbsp;₽</strong></li>
+                  <li><span>Картошка</span><strong>250&nbsp;₽</strong></li>
+                </ul>
+              </section>
+            </div>
+          </section>
+        </div>
       </div>
     </section>
     <section class="visit-section section" id="visit" aria-labelledby="visit-title">
@@ -105,7 +270,7 @@
         </a>
         <a href="#top" class="back-top">Наверх <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="1.5"/></svg></a>
       </div>
-      <div class="footer-bottom"><span>Шаурма у Хачика · Коломна</span><span>Сцены приготовления созданы с помощью ИИ.</span></div>
+      <div class="footer-bottom"><span>Шаурма у Хачика · Коломна</span><span>Иллюстрации блюд и видеосцены созданы с помощью ИИ.</span></div>
     </div>
   </footer>
 </body>

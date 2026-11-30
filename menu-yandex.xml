@@ -1,0 +1,361 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog>
+  <shop>
+    <name>Шаурма у Хачика</name>
+    <company>Шаурма у Хачика</company>
+    <url>https://mi6art.github.io/zhar-shawarma/</url>
+    <currencies>
+      <currency id="RUB" rate="1" />
+    </currencies>
+    <categories>
+      <category id="1">Шаурма и гирос</category>
+      <category id="2">На углях</category>
+      <category id="3">Выпечка</category>
+      <category id="4">Горячее и гарниры</category>
+    </categories>
+    <offers>
+      <offer id="menu-01">
+        <name>Шаурма куриная</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>Порция 300 г.</description>
+      </offer>
+      <offer id="menu-02">
+        <name>Шаурма свиная</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>330</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>Порция 300 г.</description>
+      </offer>
+      <offer id="menu-03">
+        <name>Гирос свиной</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>Порция 250 / 270 г.</description>
+      </offer>
+      <offer id="menu-04">
+        <name>Гирос куриный</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>Порция 250 / 270 г.</description>
+      </offer>
+      <offer id="menu-05">
+        <name>Гирос с люля-кебабом</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>450</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>Порция 250 / 270 г.</description>
+      </offer>
+      <offer id="menu-06">
+        <name>Гирос на тарелке</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>Порция 250 / 270 г.</description>
+      </offer>
+      <offer id="menu-07">
+        <name>Гирос от шефа</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>450</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>Порция 250 / 270 г.</description>
+      </offer>
+      <offer id="menu-08">
+        <name>Шашлык из курицы — бедро</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>450</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-09">
+        <name>Шашлык из курицы — голень</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-10">
+        <name>Шашлык из курицы — крылышки</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-11">
+        <name>Шашлык из курицы — филе грудки</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-12">
+        <name>Шашлык из свинины — шейка</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-13">
+        <name>Шашлык из свинины — рёбрышки</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-14">
+        <name>Шашлык из свинины — корейка</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-15">
+        <name>Шашлык из свинины — мякоть</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-16">
+        <name>Шашлык из баранины — корейка</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-17">
+        <name>Шашлык из баранины — рёбра</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-18">
+        <name>Шашлык из баранины — мякоть</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-19">
+        <name>Люля-кебаб — баранина</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 250 г.</description>
+      </offer>
+      <offer id="menu-20">
+        <name>Люля-кебаб — курица</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>450</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 250 г.</description>
+      </offer>
+      <offer id="menu-21">
+        <name>Люля-кебаб — говядина</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 250 г.</description>
+      </offer>
+      <offer id="menu-22">
+        <name>Форель на углях</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-23">
+        <name>Карп на углях</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-24">
+        <name>Хачапури аджарский</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>550</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>Порция 400 г.</description>
+      </offer>
+      <offer id="menu-25">
+        <name>Хачапури имеретинский</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>Порция 400 г.</description>
+      </offer>
+      <offer id="menu-26">
+        <name>Хачапури мегрельский</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>Порция 400 г.</description>
+      </offer>
+      <offer id="menu-27">
+        <name>Осетинский пирог с сыром</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>Порция 500 г.</description>
+      </offer>
+      <offer id="menu-28">
+        <name>Осетинский пирог с мясом</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>Порция 500 г.</description>
+      </offer>
+      <offer id="menu-29">
+        <name>Осетинский пирог с картошкой</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>Порция 500 г.</description>
+      </offer>
+      <offer id="menu-30">
+        <name>Осетинский пирог со шпинатом</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>Порция 500 г.</description>
+      </offer>
+      <offer id="menu-31">
+        <name>Пицца по-гречески «Афина»</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>Порция 400 г.</description>
+      </offer>
+      <offer id="menu-32">
+        <name>Пицца по-гречески «Маргарита»</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>Порция 400 г.</description>
+      </offer>
+      <offer id="menu-33">
+        <name>Пицца по-гречески с грибами</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>Порция 400 г.</description>
+      </offer>
+      <offer id="menu-34">
+        <name>Пицца по-гречески с беконом</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>Порция 400 г.</description>
+      </offer>
+      <offer id="menu-35">
+        <name>Пицца по-гречески пеперони</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>Порция 400 г.</description>
+      </offer>
+      <offer id="menu-36">
+        <name>Пицца по-гречески салями</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>Порция 400 г.</description>
+      </offer>
+      <offer id="menu-37">
+        <name>Курица гриль</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>680</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <description>Порция 1 кг.</description>
+      </offer>
+      <offer id="menu-38">
+        <name>Рулька</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <description>Порция 1 кг.</description>
+      </offer>
+      <offer id="menu-39">
+        <name>Цыплёнок табака</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <description>Порция 1 шт..</description>
+      </offer>
+      <offer id="menu-40">
+        <name>Плов</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>350</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <description>Порция 250 г.</description>
+      </offer>
+      <offer id="menu-41">
+        <name>Овощи на гриле</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <description>Порция 200 г.</description>
+      </offer>
+      <offer id="menu-42">
+        <name>Шампиньоны на углях</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+      </offer>
+      <offer id="menu-43">
+        <name>Картошка</name>
+        <vendor>Шаурма у Хачика</vendor>
+        <price>250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

@@ -200,7 +200,10 @@ html:not(.js) :is(.chapter-nav, .motion-toggle) { display: none; }
 .footer-top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-xl); padding-bottom: 40px; }
 .footer-top .wordmark img { width: 117px; }
 .back-top { display: inline-flex; align-items: center; min-height: 48px; font-size: 12px; gap: var(--space-lg); }
-.footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: var(--space-xl); padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); font-size: 11px; color: var(--color-muted); }
+.footer-bottom { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-xl); padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); font-size: 11px; color: var(--color-muted); }
+.footer-legal { display: grid; gap: .25rem; color: var(--color-ink-2); font-size: .8125rem; }
+.footer-legal-ids { display: flex; flex-wrap: wrap; gap: .2rem .75rem; font-variant-numeric: tabular-nums; }
+.footer-legal-ids span { white-space: nowrap; }
 @media (min-width: 1600px) { .story-content { padding-left: 80px; } }
 @media (max-width: 1100px) { :root { --gutter: 40px; --gap-columns: 32px; --text-display: clamp(5rem, 10vw, 8rem); } .main-nav { gap: var(--space-lg); } .stage-bottom { gap: var(--space-lg); } .chapter { max-width: 460px; } }
 @media (max-width: 759px) {

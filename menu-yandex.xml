@@ -20,7 +20,7 @@
         <price>300</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
-        <description>Порция 300 г.</description>
+        <description>Шаурма с курицей в лаваше, порция 300 г. Можно заказать с доставкой или забрать на улице Ленина, 96Б в Коломне.</description>
       </offer>
       <offer id="menu-02">
         <name>Шаурма свиная</name>
@@ -28,7 +28,7 @@
         <price>330</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
-        <description>Порция 300 г.</description>
+        <description>Шаурма со свининой в лаваше, порция 300 г. Подойдёт для обеда или заказа навынос.</description>
       </offer>
       <offer id="menu-03">
         <name>Гирос свиной</name>
@@ -36,7 +36,7 @@
         <price>400</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
-        <description>Порция 250 / 270 г.</description>
+        <description>Гирос со свининой из меню «Шаурмы у Хачика» в Коломне. Вес по меню 250/270 г.</description>
       </offer>
       <offer id="menu-04">
         <name>Гирос куриный</name>
@@ -44,7 +44,7 @@
         <price>300</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
-        <description>Порция 250 / 270 г.</description>
+        <description>Куриный гирос, вес по меню 250/270 г. Доступны доставка и самовывоз.</description>
       </offer>
       <offer id="menu-05">
         <name>Гирос с люля-кебабом</name>
@@ -52,7 +52,7 @@
         <price>450</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
-        <description>Порция 250 / 270 г.</description>
+        <description>Гирос с люля-кебабом на обед или перекус. Вес по меню 250/270 г.</description>
       </offer>
       <offer id="menu-06">
         <name>Гирос на тарелке</name>
@@ -60,7 +60,7 @@
         <price>400</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
-        <description>Порция 250 / 270 г.</description>
+        <description>Гирос в подаче на тарелке. Вес по меню 250/270 г. Можно заказать навынос.</description>
       </offer>
       <offer id="menu-07">
         <name>Гирос от шефа</name>
@@ -68,7 +68,7 @@
         <price>450</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
-        <description>Порция 250 / 270 г.</description>
+        <description>Гирос от шефа в меню «Шаурмы у Хачика». Вес по меню 250/270 г.</description>
       </offer>
       <offer id="menu-08">
         <name>Шашлык из курицы — бедро</name>
@@ -76,7 +76,7 @@
         <price>450</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Куриный шашлык из бедра на углях, порция 200 г. Можно заказать с доставкой или забрать в Коломне.</description>
       </offer>
       <offer id="menu-09">
         <name>Шашлык из курицы — голень</name>
@@ -84,7 +84,7 @@
         <price>400</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Шашлык из куриной голени на углях, порция 200 г. Подойдёт к овощам на гриле или картошке.</description>
       </offer>
       <offer id="menu-10">
         <name>Шашлык из курицы — крылышки</name>
@@ -92,7 +92,7 @@
         <price>300</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Куриные крылышки на углях, порция 200 г. Можно заказать как горячее или дополнить гарниром.</description>
       </offer>
       <offer id="menu-11">
         <name>Шашлык из курицы — филе грудки</name>
@@ -100,7 +100,7 @@
         <price>500</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Шашлык из филе куриной грудки на углях, порция 200 г. Доступны доставка и самовывоз.</description>
       </offer>
       <offer id="menu-12">
         <name>Шашлык из свинины — шейка</name>
@@ -108,7 +108,7 @@
         <price>600</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Шашлык из свиной шейки на углях, порция 200 г. Самовывоз на улице Ленина, 96Б в Коломне.</description>
       </offer>
       <offer id="menu-13">
         <name>Шашлык из свинины — рёбрышки</name>
@@ -116,7 +116,7 @@
         <price>550</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Свиные рёбрышки на углях, порция 200 г. Можно дополнить овощами на гриле.</description>
       </offer>
       <offer id="menu-14">
         <name>Шашлык из свинины — корейка</name>
@@ -124,7 +124,7 @@
         <price>550</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Шашлык из свиной корейки на углях, порция 200 г. Можно взять навынос.</description>
       </offer>
       <offer id="menu-15">
         <name>Шашлык из свинины — мякоть</name>
@@ -132,7 +132,7 @@
         <price>550</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Шашлык из мякоти свинины на углях, порция 200 г. Подойдёт к картошке или овощам на гриле.</description>
       </offer>
       <offer id="menu-16">
         <name>Шашлык из баранины — корейка</name>
@@ -140,7 +140,7 @@
         <price>700</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Корейка баранины на углях, порция 200 г. Блюдо из раздела шашлыков.</description>
       </offer>
       <offer id="menu-17">
         <name>Шашлык из баранины — рёбра</name>
@@ -148,7 +148,7 @@
         <price>500</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Бараньи рёбра на углях, порция 200 г. Доступны доставка и самовывоз.</description>
       </offer>
       <offer id="menu-18">
         <name>Шашлык из баранины — мякоть</name>
@@ -156,7 +156,7 @@
         <price>600</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Шашлык из мякоти баранины на углях, порция 200 г. Можно заказать навынос в Коломне.</description>
       </offer>
       <offer id="menu-19">
         <name>Люля-кебаб — баранина</name>
@@ -164,7 +164,7 @@
         <price>600</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 250 г.</description>
+        <description>Люля-кебаб из баранины на углях, порция 250 г. К нему можно добавить овощи на гриле.</description>
       </offer>
       <offer id="menu-20">
         <name>Люля-кебаб — курица</name>
@@ -172,7 +172,7 @@
         <price>450</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 250 г.</description>
+        <description>Куриный люля-кебаб на углях, порция 250 г. Можно заказать на обед или взять с собой.</description>
       </offer>
       <offer id="menu-21">
         <name>Люля-кебаб — говядина</name>
@@ -180,7 +180,7 @@
         <price>550</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 250 г.</description>
+        <description>Люля-кебаб из говядины на углях, порция 250 г. Доступны доставка и самовывоз.</description>
       </offer>
       <offer id="menu-22">
         <name>Форель на углях</name>
@@ -188,7 +188,7 @@
         <price>600</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Форель, приготовленная на углях, порция 200 г. Можно заказать с гарниром из меню.</description>
       </offer>
       <offer id="menu-23">
         <name>Карп на углях</name>
@@ -196,7 +196,7 @@
         <price>400</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Карп на углях, порция 200 г. Горячее из рыбы можно заказать навынос.</description>
       </offer>
       <offer id="menu-24">
         <name>Хачапури аджарский</name>
@@ -204,7 +204,7 @@
         <price>550</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <description>Порция 400 г.</description>
+        <description>Хачапури по-аджарски, порция 400 г. Можно заказать с доставкой или забрать на Ленина, 96Б в Коломне.</description>
       </offer>
       <offer id="menu-25">
         <name>Хачапури имеретинский</name>
@@ -212,7 +212,7 @@
         <price>500</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <description>Порция 400 г.</description>
+        <description>Имеретинский хачапури, порция 400 г. Грузинская выпечка к обеду или на самовывоз.</description>
       </offer>
       <offer id="menu-26">
         <name>Хачапури мегрельский</name>
@@ -220,7 +220,7 @@
         <price>600</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <description>Порция 400 г.</description>
+        <description>Хачапури по-мегрельски, порция 400 г. Можно заказать с доставкой или взять с собой.</description>
       </offer>
       <offer id="menu-27">
         <name>Осетинский пирог с сыром</name>
@@ -228,7 +228,7 @@
         <price>650</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <description>Порция 500 г.</description>
+        <description>Осетинский пирог с сырной начинкой, 500 г. Можно заказать с доставкой или забрать в Коломне.</description>
       </offer>
       <offer id="menu-28">
         <name>Осетинский пирог с мясом</name>
@@ -236,7 +236,7 @@
         <price>750</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <description>Порция 500 г.</description>
+        <description>Осетинский пирог с мясной начинкой, 500 г. Доступны доставка и самовывоз.</description>
       </offer>
       <offer id="menu-29">
         <name>Осетинский пирог с картошкой</name>
@@ -244,7 +244,7 @@
         <price>500</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <description>Порция 500 г.</description>
+        <description>Осетинский пирог с картофельной начинкой, 500 г. Можно взять навынос.</description>
       </offer>
       <offer id="menu-30">
         <name>Осетинский пирог со шпинатом</name>
@@ -252,7 +252,7 @@
         <price>700</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <description>Порция 500 г.</description>
+        <description>Осетинский пирог со шпинатом, 500 г. Выпечка с зеленью на доставку или самовывоз.</description>
       </offer>
       <offer id="menu-31">
         <name>Пицца по-гречески «Афина»</name>
@@ -260,7 +260,7 @@
         <price>700</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <description>Порция 400 г.</description>
+        <description>Греческая пицца «Афина», порция 400 г. Можно заказать с доставкой или забрать в Коломне.</description>
       </offer>
       <offer id="menu-32">
         <name>Пицца по-гречески «Маргарита»</name>
@@ -268,7 +268,7 @@
         <price>600</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <description>Порция 400 г.</description>
+        <description>Пицца «Маргарита» по-гречески, порция 400 г. Можно взять с собой.</description>
       </offer>
       <offer id="menu-33">
         <name>Пицца по-гречески с грибами</name>
@@ -276,7 +276,7 @@
         <price>500</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <description>Порция 400 г.</description>
+        <description>Пицца с грибами по-гречески, порция 400 г. Доступны доставка и самовывоз.</description>
       </offer>
       <offer id="menu-34">
         <name>Пицца по-гречески с беконом</name>
@@ -284,7 +284,7 @@
         <price>600</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <description>Порция 400 г.</description>
+        <description>Греческая пицца с беконом, порция 400 г. Подойдёт для обеда или заказа навынос.</description>
       </offer>
       <offer id="menu-35">
         <name>Пицца по-гречески пеперони</name>
@@ -292,7 +292,7 @@
         <price>600</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <description>Порция 400 г.</description>
+        <description>Пицца пепперони по-гречески, порция 400 г. Можно заказать с доставкой или забрать в Коломне.</description>
       </offer>
       <offer id="menu-36">
         <name>Пицца по-гречески салями</name>
@@ -300,7 +300,7 @@
         <price>600</price>
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
-        <description>Порция 400 г.</description>
+        <description>Пицца с салями по-гречески, порция 400 г. Можно взять с собой.</description>
       </offer>
       <offer id="menu-37">
         <name>Курица гриль</name>
@@ -308,7 +308,7 @@
         <price>680</price>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
-        <description>Порция 1 кг.</description>
+        <description>Курица гриль, порция 1 кг. Можно заказать с доставкой или забрать на улице Ленина, 96Б в Коломне.</description>
       </offer>
       <offer id="menu-38">
         <name>Рулька</name>
@@ -316,7 +316,7 @@
         <price>850</price>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
-        <description>Порция 1 кг.</description>
+        <description>Рулька, порция 1 кг. Горячее можно заказать с картошкой или овощами на гриле.</description>
       </offer>
       <offer id="menu-39">
         <name>Цыплёнок табака</name>
@@ -324,7 +324,7 @@
         <price>600</price>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
-        <description>Порция 1 шт..</description>
+        <description>Цыплёнок табака, 1 шт. Можно заказать на самовывоз в Коломне.</description>
       </offer>
       <offer id="menu-40">
         <name>Плов</name>
@@ -332,7 +332,7 @@
         <price>350</price>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
-        <description>Порция 250 г.</description>
+        <description>Плов, порция 250 г. Горячее на обед с доставкой или самовывозом.</description>
       </offer>
       <offer id="menu-41">
         <name>Овощи на гриле</name>
@@ -340,7 +340,7 @@
         <price>300</price>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
-        <description>Порция 200 г.</description>
+        <description>Овощи на гриле, порция 200 г. Гарнир к шашлыку, люля-кебабу или рыбе на углях.</description>
       </offer>
       <offer id="menu-42">
         <name>Шампиньоны на углях</name>
@@ -348,6 +348,7 @@
         <price>300</price>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
+        <description>Шампиньоны, приготовленные на углях. Грибной гарнир к шашлыку или рыбе.</description>
       </offer>
       <offer id="menu-43">
         <name>Картошка</name>
@@ -355,6 +356,7 @@
         <price>250</price>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
+        <description>Картошка на гарнир к шашлыку, курице гриль или другому горячему из меню.</description>
       </offer>
     </offers>
   </shop>

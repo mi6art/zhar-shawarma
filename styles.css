@@ -152,6 +152,60 @@ html:not(.js) :is(.chapter-nav, .motion-toggle) { display: none; }
   .menu-feature-arrow { display: none; }
   .menu-groups { grid-template-columns: minmax(0, 1fr); }
 }
+.banquet-section {
+  padding-block: clamp(2.75rem, 4.2vw, 4rem);
+  scroll-margin-top: 2rem;
+  background: var(--color-paper-2);
+  color: var(--color-ink);
+}
+.banquet-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr);
+  align-items: center;
+  gap: var(--gap-columns);
+}
+.banquet-copy h2 {
+  font-size: clamp(2.5rem, 5.6vw, 5.375rem);
+  line-height: .96;
+}
+.banquet-copy h2 span { display: block; }
+.banquet-copy p {
+  max-width: 38ch;
+  margin-block: var(--space-lg) var(--space-xl);
+  color: var(--color-ink);
+  font-size: clamp(1rem, 1.65vw, 1.5rem);
+}
+.banquet-action {
+  min-height: clamp(3.25rem, 5vw, 4.75rem);
+  min-width: clamp(15rem, 23vw, 21.25rem);
+  justify-content: space-between;
+  padding-inline: clamp(1.25rem, 2.5vw, 2.25rem);
+  font-size: clamp(1rem, 1.5vw, 1.375rem);
+}
+.banquet-photo {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 14px;
+}
+@media (max-width: 860px) {
+  .banquet-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "title" "intro" "photo" "action";
+    gap: var(--space-md);
+  }
+  .banquet-copy { display: contents; }
+  .banquet-copy h2 { grid-area: title; font-size: clamp(2.5rem, 8vw, 4.125rem); }
+  .banquet-copy p { grid-area: intro; margin: 0; }
+  .banquet-photo { grid-area: photo; }
+  .banquet-action {
+    grid-area: action;
+    justify-self: start;
+    min-width: 0;
+    justify-content: center;
+    font-size: .875rem;
+  }
+}
 .visit-layout { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--gap-columns); }
 .visit-section, .policy-page { --color-focus: #914527; background: #f0e7d7; color: #271e16; }
 .visit-layout h2 { line-height: .95; }
